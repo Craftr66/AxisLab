@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 8,
+  "id": "7b3975d0-c03f-45e7-b9ff-e3735c5accea",
+  "name": "AxisLab 2\u00D72 \u591A\u4EF6\u8FDE\u7EED\u7801\u579B\u6F14\u793A",
+  "nextDeviceNumber": 8,
+  "devices": [
+    {
+      "id": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+      "typeId": "robot.generic6r",
+      "name": "\u516D\u8F74\u673A\u68B0\u81C2 1",
+      "deviceNumber": 1,
+      "parentId": null,
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "parameters": {
+        "width": 640,
+        "height": 480,
+        "fx": 554.256,
+        "fy": 554.256,
+        "cx": 320,
+        "cy": 240,
+        "sizeX": 120,
+        "sizeY": 120,
+        "sizeZ": 120
+      },
+      "configurationRevision": 1,
+      "visible": true,
+      "attachmentFrameId": "base",
+      "robot": {
+        "modelId": "axislab-6r-v1",
+        "jointPositions": [
+          44.989092968534585,
+          -6.635576573017421,
+          6.856699277278576,
+          2.8352748817192706E-10,
+          89.77885579169866,
+          44.989092968526414
+        ],
+        "toolTransform": {
+          "x": 0,
+          "y": 0,
+          "z": 80,
+          "rx": 0,
+          "ry": -90,
+          "rz": 0
+        },
+        "geometry": {
+          "baseHeight": 135,
+          "shoulderHeight": 110,
+          "upperArm": 300,
+          "forearm": 280,
+          "wrist1": 80,
+          "wrist2": 70,
+          "flangeLength": 55,
+          "joint1Diameter": 110,
+          "joint2Diameter": 110,
+          "joint3Diameter": 110,
+          "joint4Diameter": 74,
+          "joint5Diameter": 74,
+          "joint6Diameter": 74
+        },
+        "workTransform": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      },
+      "conveyor": null,
+      "gripper": null,
+      "photoelectric": null
+    },
+    {
+      "id": "8dc7ce1f-6a21-47e0-9402-cd72ffaacc5a",
+      "typeId": "mechanism.conveyor",
+      "name": "\u8FDB\u6599\u4F20\u9001\u5E26",
+      "deviceNumber": 2,
+      "parentId": null,
+      "transform": {
+        "x": 240.08758393330834,
+        "y": 0,
+        "z": 191.602891649813,
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "parameters": {
+        "width": 640,
+        "height": 480,
+        "fx": 554.256,
+        "fy": 554.256,
+        "cx": 320,
+        "cy": 240,
+        "sizeX": 280,
+        "sizeY": 160,
+        "sizeZ": 50
+      },
+      "configurationRevision": 1,
+      "visible": true,
+      "attachmentFrameId": "base",
+      "robot": null,
+      "conveyor": {
+        "speed": 90
+      },
+      "gripper": null,
+      "photoelectric": null
+    },
+    {
+      "id": "02f8446b-dd7d-4d4b-9a0f-a19cc1217ea6",
+      "typeId": "camera.pinhole",
+      "name": "\u9876\u90E8\u5B9A\u4F4D\u76F8\u673A",
+      "deviceNumber": 3,
+      "parentId": null,
+      "transform": {
+        "x": 270.08758393330834,
+        "y": 0,
+        "z": 850,
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "parameters": {
+        "width": 640,
+        "height": 480,
+        "fx": 554.256,
+        "fy": 554.256,
+        "cx": 320,
+        "cy": 240,
+        "sizeX": 120,
+        "sizeY": 120,
+        "sizeZ": 120
+      },
+      "configurationRevision": 1,
+      "visible": true,
+      "attachmentFrameId": "base",
+      "robot": null,
+      "conveyor": null,
+      "gripper": null,
+      "photoelectric": null
+    },
+    {
+      "id": "71dd3100-b25b-49a6-a15e-2c8c90ceb295",
+      "typeId": "sensor.photoelectric",
+      "name": "\u5230\u4F4D\u5149\u7535",
+      "deviceNumber": 4,
+      "parentId": "8dc7ce1f-6a21-47e0-9402-cd72ffaacc5a",
+      "transform": {
+        "x": 52,
+        "y": 0,
+        "z": 45,
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "parameters": {
+        "width": 640,
+        "height": 480,
+        "fx": 554.256,
+        "fy": 554.256,
+        "cx": 320,
+        "cy": 240,
+        "sizeX": 4,
+        "sizeY": 180,
+        "sizeZ": 20
+      },
+      "configurationRevision": 1,
+      "visible": true,
+      "attachmentFrameId": "base",
+      "robot": null,
+      "conveyor": null,
+      "gripper": null,
+      "photoelectric": {
+        "cameraId": "02f8446b-dd7d-4d4b-9a0f-a19cc1217ea6",
+        "stopConveyorId": "8dc7ce1f-6a21-47e0-9402-cd72ffaacc5a",
+        "enabled": true
+      }
+    },
+    {
+      "id": "dfcfc097-034a-43d7-b26e-3753e3a3ff84",
+      "typeId": "tool.gripper",
+      "name": "TCP \u5E73\u884C\u5939\u722A",
+      "deviceNumber": 5,
+      "parentId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "rx": 0,
+        "ry": 90,
+        "rz": 0
+      },
+      "parameters": {
+        "width": 640,
+        "height": 480,
+        "fx": 554.256,
+        "fy": 554.256,
+        "cx": 320,
+        "cy": 240,
+        "sizeX": 80,
+        "sizeY": 60,
+        "sizeZ": 60
+      },
+      "configurationRevision": 1,
+      "visible": true,
+      "attachmentFrameId": "tool",
+      "robot": null,
+      "conveyor": null,
+      "gripper": {
+        "graspRange": 15
+      },
+      "photoelectric": null
+    },
+    {
+      "id": "37219b3b-2890-46b8-b32f-74077693ff0c",
+      "typeId": "material.workpiece",
+      "name": "\u5F85\u6293\u53D6\u5DE5\u4EF6",
+      "deviceNumber": 6,
+      "parentId": "8dc7ce1f-6a21-47e0-9402-cd72ffaacc5a",
+      "transform": {
+        "x": -110,
+        "y": 0,
+        "z": 45,
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "parameters": {
+        "width": 640,
+        "height": 480,
+        "fx": 554.256,
+        "fy": 554.256,
+        "cx": 320,
+        "cy": 240,
+        "sizeX": 40,
+        "sizeY": 40,
+        "sizeZ": 40
+      },
+      "configurationRevision": 3,
+      "visible": true,
+      "attachmentFrameId": "base",
+      "robot": null,
+      "conveyor": null,
+      "gripper": null,
+      "photoelectric": null
+    },
+    {
+      "id": "ad2e8731-c68a-434d-87aa-c164a0866761",
+      "typeId": "geometry.box",
+      "name": "\u653E\u6599\u5DE5\u4F4D",
+      "deviceNumber": 7,
+      "parentId": null,
+      "transform": {
+        "x": 230.08758393330834,
+        "y": 230,
+        "z": 108.3014458249065,
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "parameters": {
+        "width": 640,
+        "height": 480,
+        "fx": 554.256,
+        "fy": 554.256,
+        "cx": 320,
+        "cy": 240,
+        "sizeX": 150,
+        "sizeY": 150,
+        "sizeZ": 216.602891649813
+      },
+      "configurationRevision": 2,
+      "visible": true,
+      "attachmentFrameId": "base",
+      "robot": null,
+      "conveyor": null,
+      "gripper": null,
+      "photoelectric": null
+    }
+  ],
+  "teachPoints": [
+    {
+      "id": "8e000d78-673c-4855-8cf2-c67b60214e7a",
+      "number": 1,
+      "robotId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+      "name": "01 \u53D6\u6599\u63A5\u8FD1",
+      "joints": [
+        -2.5920884492925424E-11,
+        -17.414191379377556,
+        18.94974320534824,
+        3.064799208610901E-11,
+        88.46444598621694,
+        -2.7524541451448738E-11
+      ],
+      "frame": "base",
+      "target": {
+        "x": 270.08758756749774,
+        "y": -1.2572078194124425E-11,
+        "z": 316.6028675554682,
+        "rx": 0.0008023402545594049,
+        "ry": 89.99999774112727,
+        "rz": 0.0008023402553417802
+      },
+      "dependencySignature": "527321F3A00A44C4C9E4B51359A42E4C7B093618E2A2D0C7DB309563977454B3"
+    },
+    {
+      "id": "2221eca4-80dd-43e8-928a-6d43d7714003",
+      "number": 2,
+      "robotId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+      "name": "02 \u53D6\u6599",
+      "joints": [
+        -2.6674972430732252E-11,
+        -15.000000102717184,
+        30.00000330653293,
+        3.044663308271056E-11,
+        74.9999945305297,
+        -3.431414899603573E-11
+      ],
+      "frame": "base",
+      "target": {
+        "x": 270.0875863100791,
+        "y": -2.0519753691938596E-11,
+        "z": 236.60287206636457,
+        "rx": 0.0007437242854397331,
+        "ry": 89.9999979086902,
+        "rz": 0.0007437242851987388
+      },
+      "dependencySignature": "527321F3A00A44C4C9E4B51359A42E4C7B093618E2A2D0C7DB309563977454B3"
+    },
+    {
+      "id": "684085a0-59d2-4393-b2d3-b18423b749fa",
+      "number": 3,
+      "robotId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+      "name": "03 \u62AC\u5347",
+      "joints": [
+        -2.1726232845149636E-10,
+        -17.410218769211408,
+        15.763653637040676,
+        2.8914695374379447E-10,
+        91.6465445825631,
+        -2.2369164746321096E-10
+      ],
+      "frame": "base",
+      "target": {
+        "x": 270.0881336436401,
+        "y": 9.960143521488956E-12,
+        "z": 336.6003435909819,
+        "rx": 0.0008058574747444999,
+        "ry": 89.99997945614095,
+        "rz": 0.0008058574894821234
+      },
+      "dependencySignature": "527321F3A00A44C4C9E4B51359A42E4C7B093618E2A2D0C7DB309563977454B3"
+    },
+    {
+      "id": "1a148a5e-d772-434b-b5aa-4fd5799bd2a3",
+      "number": 4,
+      "robotId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+      "name": "04 \u653E\u6599\u63A5\u8FD1",
+      "joints": [
+        44.988913609739484,
+        -6.6358651616871125,
+        6.856699361652238,
+        -5.895766972786615E-06,
+        89.7791596902573,
+        44.98891881160658
+      ],
+      "frame": "base",
+      "target": {
+        "x": 230.08733438134718,
+        "y": 229.99828073654305,
+        "z": 336.6026485356068,
+        "rx": 1.0103767310455096,
+        "ry": 89.99999146226354,
+        "rz": 1.010371548837062
+      },
+      "dependencySignature": "527321F3A00A44C4C9E4B51359A42E4C7B093618E2A2D0C7DB309563977454B3"
+    },
+    {
+      "id": "05af982c-c86b-4049-8913-33bf9f2f838a",
+      "number": 5,
+      "robotId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+      "name": "05 \u653E\u6599",
+      "joints": [
+        44.98909296741781,
+        -3.763927816434319,
+        20.347981153083612,
+        2.0604728390279282E-10,
+        73.41592570673036,
+        44.98909296741414
+      ],
+      "frame": "base",
+      "target": {
+        "x": 230.0876184892641,
+        "y": 230.00003453337433,
+        "z": 236.6011101990552,
+        "rx": 44.98963287075527,
+        "ry": 89.99997903468456,
+        "rz": 44.98963286990996
+      },
+      "dependencySignature": "527321F3A00A44C4C9E4B51359A42E4C7B093618E2A2D0C7DB309563977454B3"
+    },
+    {
+      "id": "91967e7d-8b50-4c8b-9e8e-1e2750bdf2cf",
+      "number": 6,
+      "robotId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+      "name": "06 \u9000\u56DE",
+      "joints": [
+        44.989092968534585,
+        -6.635576573017421,
+        6.856699277278576,
+        2.8352748817192706E-10,
+        89.77885579169866,
+        44.989092968526414
+      ],
+      "frame": "base",
+      "target": {
+        "x": 230.08769500494788,
+        "y": 230.00011102933328,
+        "z": 336.60101043433394,
+        "rx": 44.98984839900957,
+        "ry": 89.99997848558174,
+        "rz": 44.989848400404696
+      },
+      "dependencySignature": "527321F3A00A44C4C9E4B51359A42E4C7B093618E2A2D0C7DB309563977454B3"
+    }
+  ],
+  "nextTeachPointNumber": 7,
+  "cellSequence": {
+    "id": "620ae80e-1748-4d13-85ae-d517c56e00cd",
+    "name": "\u8FDE\u7EED\u81EA\u52A8\u7801\u579B \u00B7 2\u00D72 \u6599\u76D8",
+    "robotId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+    "conveyorId": "8dc7ce1f-6a21-47e0-9402-cd72ffaacc5a",
+    "sensorId": "71dd3100-b25b-49a6-a15e-2c8c90ceb295",
+    "gripperId": "dfcfc097-034a-43d7-b26e-3753e3a3ff84",
+    "cameraId": "02f8446b-dd7d-4d4b-9a0f-a19cc1217ea6",
+    "steps": [
+      {
+        "name": "\u6253\u5F00\u5939\u722A",
+        "action": "Grip",
+        "deviceId": "dfcfc097-034a-43d7-b26e-3753e3a3ff84",
+        "pointId": null,
+        "value": 0,
+        "timeout": 30,
+        "label": "START",
+        "targetLabel": null
+      },
+      {
+        "name": "\u5165\u53E3\u81EA\u52A8\u4F9B\u6599",
+        "action": "SpawnPart",
+        "deviceId": "8dc7ce1f-6a21-47e0-9402-cd72ffaacc5a",
+        "pointId": null,
+        "value": 0,
+        "timeout": 15,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u542F\u52A8\u4F20\u9001\u5E26",
+        "action": "Conveyor",
+        "deviceId": "8dc7ce1f-6a21-47e0-9402-cd72ffaacc5a",
+        "pointId": null,
+        "value": 90,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u7B49\u5F85\u5149\u7535\u4E0A\u5347\u6CBF",
+        "action": "WaitSensor",
+        "deviceId": "71dd3100-b25b-49a6-a15e-2c8c90ceb295",
+        "pointId": null,
+        "value": 0,
+        "timeout": 60,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u505C\u5E26\u786E\u8BA4",
+        "action": "Conveyor",
+        "deviceId": "8dc7ce1f-6a21-47e0-9402-cd72ffaacc5a",
+        "pointId": null,
+        "value": 0,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u7B49\u5F85\u5149\u7535\u89E6\u53D1\u56FE\u50CF\u5B8C\u6210",
+        "action": "WaitCapture",
+        "deviceId": "02f8446b-dd7d-4d4b-9a0f-a19cc1217ea6",
+        "pointId": null,
+        "value": 0,
+        "timeout": 15,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u53D6\u6599\u63A5\u8FD1",
+        "action": "MoveTeach",
+        "deviceId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+        "pointId": "8e000d78-673c-4855-8cf2-c67b60214e7a",
+        "value": 0,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u5230\u8FBE\u53D6\u6599\u70B9",
+        "action": "MoveTeach",
+        "deviceId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+        "pointId": "2221eca4-80dd-43e8-928a-6d43d7714003",
+        "value": 0,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u95ED\u5408\u5939\u722A\u5E76\u786E\u8BA4\u5DE5\u4EF6",
+        "action": "Grip",
+        "deviceId": "dfcfc097-034a-43d7-b26e-3753e3a3ff84",
+        "pointId": null,
+        "value": 1,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u62AC\u5347\u5DE5\u4EF6",
+        "action": "MoveTeach",
+        "deviceId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+        "pointId": "684085a0-59d2-4393-b2d3-b18423b749fa",
+        "value": 0,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u5DE5\u4F4D\u7801\u653E\u63A5\u8FD1",
+        "action": "MoveStation",
+        "deviceId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+        "pointId": "05af982c-c86b-4049-8913-33bf9f2f838a",
+        "value": 100,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u5DE5\u4F4D\u7CBE\u51C6\u4E0B\u653E",
+        "action": "MoveStation",
+        "deviceId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+        "pointId": "05af982c-c86b-4049-8913-33bf9f2f838a",
+        "value": 0,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u91CA\u653E\u5DE5\u4EF6\u5E76\u6807\u8BB0\u5360\u7528",
+        "action": "Grip",
+        "deviceId": "dfcfc097-034a-43d7-b26e-3753e3a3ff84",
+        "pointId": null,
+        "value": 0,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u5DE5\u4F4D\u5B89\u5168\u62AC\u5347",
+        "action": "MoveStation",
+        "deviceId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+        "pointId": "05af982c-c86b-4049-8913-33bf9f2f838a",
+        "value": 100,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      },
+      {
+        "name": "\u9000\u56DE\u5B89\u5168\u4F4D",
+        "action": "MoveTeach",
+        "deviceId": "e410115a-9907-4b93-b96d-e7e5c6faf2b7",
+        "pointId": "91967e7d-8b50-4c8b-9e8e-1e2750bdf2cf",
+        "value": 0,
+        "timeout": 30,
+        "label": null,
+        "targetLabel": null
+      }
+    ],
+    "speedPercent": 50,
+    "maxCycles": 4,
+    "feeder": {
+      "randomY": 0,
+      "randomRz": 0,
+      "minGap": 20
+    },
+    "station": {
+      "rows": 2,
+      "cols": 2,
+      "pitchX": 56,
+      "pitchY": 56
+    }
+  }
+}

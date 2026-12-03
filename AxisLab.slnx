@@ -1,17 +1,20 @@
-﻿<Solution>
-  <Folder Name="/src/">
-    <Project Path="src/Core/AxisLab.Core.csproj" />
-    <Project Path="src/Host/AxisLab.Host.csproj" />
-    <Project Path="src/Desktop/AxisLab.Desktop.csproj" />
-    <Project Path="src/VirtualCamera/AxisLab.VirtualCamera.csproj" />
+<Solution>
+  <Folder Name="/02_仿真仪器源码/">
+    <Project Path="02_仿真仪器源码/Core/AxisLab.Core.csproj" />
+    <Project Path="02_仿真仪器源码/Host/AxisLab.Host.csproj" />
+    <Project Path="02_仿真仪器源码/Desktop/AxisLab.Desktop.csproj" />
+    <Project Path="02_仿真仪器源码/VirtualCamera/AxisLab.VirtualCamera.csproj" />
   </Folder>
-  <Folder Name="/tests/">
-    <Project Path="tests/CoreChecks/AxisLab.CoreChecks.csproj" />
-    <Project Path="tests/CommunicationChecks/AxisLab.CommunicationChecks.csproj" />
-    <Project Path="tests/WorkcellChecks/AxisLab.WorkcellChecks.csproj" />
+  <Folder Name="/03_WPF程序源码/">
+    <Project Path="03_WPF程序源码/AxisLab.WpfDemo/AxisLab.WpfDemo.csproj" />
   </Folder>
-  <Folder Name="/samples/">
-    <Project Path="samples/CSharpClient/AxisLab.CaptureClient.csproj" />
-    <Project Path="samples/ModbusClient/AxisLab.ModbusClient.csproj" />
+  <Folder Name="/04_开发与测试/tests/">
+    <Project Path="04_开发与测试/tests/CoreChecks/AxisLab.CoreChecks.csproj" />
+    <Project Path="04_开发与测试/tests/CommunicationChecks/AxisLab.CommunicationChecks.csproj" />
+    <Project Path="04_开发与测试/tests/WorkcellChecks/AxisLab.WorkcellChecks.csproj" />
+  </Folder>
+  <Folder Name="/04_开发与测试/samples/">
+    <Project Path="04_开发与测试/samples/CSharpClient/AxisLab.CaptureClient.csproj" />
+    <Project Path="04_开发与测试/samples/ModbusClient/AxisLab.ModbusClient.csproj" />
   </Folder>
 </Solution>

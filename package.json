@@ -1,14 +1,14 @@
 {
   "name": "axislab-simulator",
   "private": true,
-  "version": "2.1.0",
+  "version": "2.4.0",
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "typecheck": "tsc --noEmit -p src/Frontend/tsconfig.json",
-    "test:ui": "node scripts/ui-checks.mjs",
-    "test:camera": "node scripts/camera-checks.mjs",
-    "start": "dotnet run --project src/Host/AxisLab.Host.csproj --no-launch-profile"
+    "build": "node 04_开发与测试/scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p 02_仿真仪器源码/Frontend/tsconfig.json",
+    "test:ui": "node 04_开发与测试/scripts/ui-checks.mjs",
+    "test:camera": "node 04_开发与测试/scripts/camera-checks.mjs",
+    "start": "dotnet run --project 02_仿真仪器源码/Host/AxisLab.Host.csproj --no-launch-profile"
   },
   "dependencies": {
     "three": "0.180.0"

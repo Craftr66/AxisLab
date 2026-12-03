@@ -14,15 +14,15 @@ jobs:
           dotnet-version: '10.0.x'
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Frontend dependencies
         run: |
           corepack enable
           corepack prepare pnpm@10.20.0 --activate
           pnpm install --frozen-lockfile
-      - name: Build AxisLab without WPF or vendor SDK
-        shell: powershell
-        run: ./scripts/build.ps1
+      - name: Build AxisLab and optional client without vendor SDK
+        shell: pwsh
+        run: ./04_开发与测试/scripts/build.ps1 -SkipApps
       - name: Core and communication checks
-        shell: powershell
-        run: ./scripts/check.ps1
+        shell: pwsh
+        run: ./04_开发与测试/scripts/check.ps1

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>AxisLab</AssemblyName>
+    <Version>2.1.0</Version>
+    <Product>AxisLab</Product>
+    <Description>机械臂与视觉仿真平台</Description>
+    <ApplicationIcon>Assets/AxisLab.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Host/AxisLab.Host.csproj" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <Resource Include="Assets/AxisLab.ico" />
+    <Content Include="../Host/wwwroot/**" Link="wwwroot/%(RecursiveDir)%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../04_开发与测试/samples/*.scene.json" Link="Samples/%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../04_开发与测试/samples/CSharpClient/*.cs;../../04_开发与测试/samples/CSharpClient/*.csproj;../../04_开发与测试/samples/CSharpClient/*.md"
+             Link="Samples/CSharpClient/%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../04_开发与测试/samples/ModbusClient/*.cs;../../04_开发与测试/samples/ModbusClient/*.csproj;../../04_开发与测试/samples/ModbusClient/*.md"
+             Link="Samples/ModbusClient/%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
